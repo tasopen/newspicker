@@ -1,10 +1,3 @@
-2026-10-29T23:10:16.247762+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02737/102600069/
-2026-10-29T23:10:16.247762+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03799/102700004/
-2026-10-29T23:10:16.247762+00:00	https://www.leiphone.com/category/zaobao/ZWf8n2mgF0X5Rkfj.html
-2026-10-29T23:10:16.247762+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03798/102100005/
-2026-10-29T23:10:16.247762+00:00	https://www.theguardian.com/technology/2026/oct/29/ai-agent-coworker
-2026-10-29T23:10:16.247762+00:00	https://ai.watch.impress.co.jp/docs/news/2152418.html
-2026-10-29T23:10:16.247762+00:00	https://www.technologyreview.com/2026/10/29/1147824/monitor-ai-agents-actions-real-time/
 2026-10-30T22:53:12.335646+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00001/12135/
 2026-10-30T22:53:12.335646+00:00	https://www.theguardian.com/technology/ng-interactive/2026/oct/30/ai-ghost-hunting
 2026-10-30T22:53:12.335646+00:00	https://xtech.nikkei.com/atcl/nxt/news/24/03450/
@@ -215,3 +208,10 @@
 2026-11-28T20:19:14.692408+00:00	https://www.qbitai.com/2026/11/513555.html
 2026-11-28T20:19:14.692408+00:00	https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
 2026-11-28T20:19:14.692408+00:00	https://www.qbitai.com/2026/11/513463.html
+2026-11-29T20:19:22.722367+00:00	https://www.theguardian.com/technology/2026/nov/29/anthropic-ipo-business-productivity-inequality
+2026-11-29T20:19:22.722367+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00148/111300464/
+2026-11-29T20:19:22.722367+00:00	https://www.theguardian.com/technology/2026/nov/29/ai-may-not-have-a-soul-but-our-encounters-with-it-may-transform-ours
+2026-11-29T20:19:22.722367+00:00	https://www.theguardian.com/commentisfree/2026/nov/29/muse-mafia-meta-new-ai-assistant-protection-racket
+2026-11-29T20:19:22.722367+00:00	https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
+2026-11-29T20:19:22.722367+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600011/
+2026-11-29T20:19:22.722367+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03076/112600033/

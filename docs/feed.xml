@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 29 Nov 2026 05:19:14 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 05:19:22 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-11-30 05:17:36</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-11/2026-11-30_051736.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-11-30_051736.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 05:19:22 +0900</pubDate>
+      <description>おはようございます。11月30日のワールド AI ニュースです。Anthropicの株式公開に伴いAIが生み出す富の集中への議論が高まっているほか、テクノロジー見本市CES（シーイーエス）から大手日本企業が姿を消すなど、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-11/2026-11-30_051736.mp3" type="audio/mpeg" length="4354988" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-11/2026-11-30_051736.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:32</itunes:duration>
+      <itunes:summary>おはようございます。11月30日のワールド AI ニュースです。Anthropicの株式公開に伴いAIが生み出す富の集中への議論が高まっているほか、テクノロジー見本市CES（シーイーエス）から大手日本企業が姿を消すなど、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-11-29 05:17:34</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-11/2026-11-29_051734.mp3</link>
