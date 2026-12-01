@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 01 Dec 2026 05:19:07 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 05:19:51 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-02 05:18:07</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-02_051807.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-02_051807.mp3</guid>
+      <pubDate>Wed, 02 Dec 2026 05:19:51 +0900</pubDate>
+      <description>おはようございます。12月2日のワールド AI ニュースです。中国の先端AIを牽引するKimiとDeepSeek（ディープシーク）が新たな製品戦略へと舵を切ったほか、車載半導体の重鎮が検査現場を自動化するフィジカルAIスタートアップを立ち上げるなど、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-02_051807.mp3" type="audio/mpeg" length="4532396" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-02_051807.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:43</itunes:duration>
+      <itunes:summary>おはようございます。12月2日のワールド AI ニュースです。中国の先端AIを牽引するKimiとDeepSeek（ディープシーク）が新たな製品戦略へと舵を切ったほか、車載半導体の重鎮が検査現場を自動化するフィジカルAIスタートアップを立ち上げるなど、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-01 05:17:40</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-01_051740.mp3</link>
