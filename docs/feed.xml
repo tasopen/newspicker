@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 03 Dec 2026 01:29:20 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 05:27:27 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-04 05:26:05</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-04_052605.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-04_052605.mp3</guid>
+      <pubDate>Fri, 04 Dec 2026 05:27:27 +0900</pubDate>
+      <description>おはようございます。12月4日のワールド AI ニュースです。AIの進歩に伴う暗号解読の脅威を受けて米政府と巨大テック8社が耐量子暗号への緊急移行を呼びかけたほか、暗号リスクへの懸念からビットコインが急落するなど、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-04_052605.mp3" type="audio/mpeg" length="3348524" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-04_052605.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:29</itunes:duration>
+      <itunes:summary>おはようございます。12月4日のワールド AI ニュースです。AIの進歩に伴う暗号解読の脅威を受けて米政府と巨大テック8社が耐量子暗号への緊急移行を呼びかけたほか、暗号リスクへの懸念からビットコインが急落するなど、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-03 01:27:35</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-03_012735.mp3</link>

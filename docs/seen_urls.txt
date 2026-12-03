@@ -1,10 +1,3 @@
-2026-11-03T01:30:32.645312+00:00	https://ai.watch.impress.co.jp/docs/news/2153231.html
-2026-11-03T01:30:32.645312+00:00	https://www.zdnet.com/innovation/openai-merge-chatgpt-chat-work-tabs/
-2026-11-03T01:30:32.645312+00:00	https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/
-2026-11-03T01:30:32.645312+00:00	https://www.leiphone.com/category/ai/1mfsMzxNwaTmqZ7e.html
-2026-11-03T01:30:32.645312+00:00	https://www.leiphone.com/category/zaobao/hsSSzyalKJd6vnkf.html
-2026-11-03T01:30:32.645312+00:00	https://techcrunch.com/2026/11/02/trajectory-raises-45m-to-make-ai-model-training-accessible-to-nontechnical-experts/
-2026-11-03T01:30:32.645312+00:00	https://www.leiphone.com/category/ai/GqrJT2vlPFBxElDY.html
 2026-11-03T23:56:07.643770+00:00	https://www.theguardian.com/commentisfree/2026/nov/03/datacentres-are-deeply-unpopular-so-the-geniuses-at-openai-are-rebranding-them
 2026-11-03T23:56:07.643770+00:00	https://www.wired.com/story/heres-why-you-shouldnt-use-ai-to-vote/
 2026-11-03T23:56:07.643770+00:00	https://www.theverge.com/ai-artificial-intelligence/1025482/openai-says-chatgpt-is-catching-up-to-google-in-search
@@ -215,3 +208,10 @@
 2026-12-02T16:29:20.418521+00:00	https://www.leiphone.com/category/industrynews/NJycJYd2vgVJZsAz.html
 2026-12-02T16:29:20.418521+00:00	https://www.leiphone.com/category/zaobao/5NByaRPzSO5SqzoO.html
 2026-12-02T16:29:20.418521+00:00	https://www.itmedia.co.jp/news/article/2612/02/2000003599/
+2026-12-03T20:27:27.821292+00:00	https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption
+2026-12-03T20:27:27.821292+00:00	https://www.theguardian.com/commentisfree/2026/dec/03/ai-apocalypse-boring-serious-cyber-hacking
+2026-12-03T20:27:27.821292+00:00	https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security
+2026-12-03T20:27:27.821292+00:00	https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement
+2026-12-03T20:27:27.821292+00:00	https://www.itmedia.co.jp/news/article/2612/03/2000003702/
+2026-12-03T20:27:27.821292+00:00	https://www.theguardian.com/news/video/2026/dec/03/has-ai-cracked-encryption-the-latest
+2026-12-03T20:27:27.821292+00:00	https://ai.watch.impress.co.jp/docs/news/2161717.html
