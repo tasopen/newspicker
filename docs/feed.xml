@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 05 Dec 2026 05:19:02 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 05:18:57 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-06 05:17:34</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-06_051734.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-06_051734.mp3</guid>
+      <pubDate>Sun, 06 Dec 2026 05:18:57 +0900</pubDate>
+      <description>おはようございます。12月6日のワールド AI ニュースです。OpenAIとAnthropicがネット暗号の脆弱性を突き止め安全策の導入を急いでいるほか、歴代Claudeの驚くべき学習効率の判明や、英国情報機関トップによるAI認知戦への警告など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-06_051734.mp3" type="audio/mpeg" length="4136876" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-06_051734.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:18</itunes:duration>
+      <itunes:summary>おはようございます。12月6日のワールド AI ニュースです。OpenAIとAnthropicがネット暗号の脆弱性を突き止め安全策の導入を急いでいるほか、歴代Claudeの驚くべき学習効率の判明や、英国情報機関トップによるAI認知戦への警告など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-05 05:17:37</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-05_051737.mp3</link>
