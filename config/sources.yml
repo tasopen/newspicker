@@ -51,10 +51,6 @@ rss_feeds:
   url: https://www.qbitai.com/feed
   language: zh
   weight: 1.2
-- name: 36Kr
-  url: https://36kr.com/feed
-  language: zh
-  weight: 1.1
 - name: The Guardian - Artificial Intelligence
   url: https://www.theguardian.com/technology/artificialintelligenceai/rss
   language: en
