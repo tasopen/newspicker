@@ -1,10 +1,3 @@
-2026-11-06T23:43:11.511948+00:00	https://www.leiphone.com/category/yanxishe/u5N6lCUT0bEfanp1.html
-2026-11-06T23:43:11.511948+00:00	https://www.wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking/
-2026-11-06T23:43:11.511948+00:00	https://www.theguardian.com/us-news/2026/nov/06/democrats-renew-calls-for-datacenter-pauses
-2026-11-06T23:43:11.511948+00:00	https://www.theguardian.com/technology/2026/nov/06/ai-disruption-job-quitting
-2026-11-06T23:43:11.511948+00:00	https://www.theguardian.com/technology/2026/nov/06/teachers-and-parents-what-are-your-experiences-of-ai-generated-emails
-2026-11-06T23:43:11.511948+00:00	https://ai.watch.impress.co.jp/docs/news/2154512.html
-2026-11-06T23:43:11.511948+00:00	https://xtech.nikkei.com/atcl/nxt/news/24/03459/
 2026-11-07T22:34:01.748953+00:00	https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/
 2026-11-07T22:34:01.748953+00:00	https://www.tmtpost.com/8197100.html
 2026-11-07T22:34:01.748953+00:00	https://www.tmtpost.com/8197131.html
@@ -215,3 +208,10 @@
 2026-12-06T20:18:29.938398+00:00	https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy
 2026-12-06T20:18:29.938398+00:00	https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence
 2026-12-06T20:18:29.938398+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02980/120400057/
+2026-12-07T20:19:06.769741+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03098/110400094/
+2026-12-07T20:19:06.769741+00:00	https://www.theguardian.com/technology/2026/dec/07/ai-is-raising-concerns-over-digital-security-tell-us-how-you-are-responding
+2026-12-07T20:19:06.769741+00:00	https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect
+2026-12-07T20:19:06.769741+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00001/12216/
+2026-12-07T20:19:06.769741+00:00	https://ai.watch.impress.co.jp/docs/news/2162436.html
+2026-12-07T20:19:06.769741+00:00	https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+2026-12-07T20:19:06.769741+00:00	https://www.leiphone.com/category/ai/OmD8dLuGMtNKB82R.html
