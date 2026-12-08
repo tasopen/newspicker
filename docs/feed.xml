@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 08 Dec 2026 05:19:06 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 05:19:15 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-09 05:17:49</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-09_051749.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-09_051749.mp3</guid>
+      <pubDate>Wed, 09 Dec 2026 05:19:15 +0900</pubDate>
+      <description>おはようございます。12月9日のワールド AI ニュースです。MicrosoftがAIは制御不能になりつつあるとして米議会に包括的な安全法の制定を緊急要請したほか、Googleによる最新モデルの企業導入実績の公開や、スマートフォンの上で数学オリンピック級の推論をこなす端末向けエージェント基盤の登場など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-09_051749.mp3" type="audio/mpeg" length="4277804" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-09_051749.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:27</itunes:duration>
+      <itunes:summary>おはようございます。12月9日のワールド AI ニュースです。MicrosoftがAIは制御不能になりつつあるとして米議会に包括的な安全法の制定を緊急要請したほか、Googleによる最新モデルの企業導入実績の公開や、スマートフォンの上で数学オリンピック級の推論をこなす端末向けエージェント基盤の登場など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-08 05:17:47</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-08_051747.mp3</link>
