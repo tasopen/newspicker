@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Wed, 09 Dec 2026 05:19:15 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:19:15 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-10 05:17:43</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-10_051743.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-10_051743.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 05:19:15 +0900</pubDate>
+      <description>おはようございます。12月10日のワールド AI ニュースです。中国の公開モデルが米国の最先端モデルと同等のサイバー攻撃能力を持つことが判明したほか、Microsoftが明かした意図的な後発戦略や、AIが研究の最終成果を増やせないとする実証実験など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-10_051743.mp3" type="audio/mpeg" length="3992108" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-10_051743.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:09</itunes:duration>
+      <itunes:summary>おはようございます。12月10日のワールド AI ニュースです。中国の公開モデルが米国の最先端モデルと同等のサイバー攻撃能力を持つことが判明したほか、Microsoftが明かした意図的な後発戦略や、AIが研究の最終成果を増やせないとする実証実験など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-09 05:17:49</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-09_051749.mp3</link>

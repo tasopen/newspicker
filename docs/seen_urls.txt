@@ -1,10 +1,3 @@
-2026-11-08T22:44:55.073586+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600007/103000229/
-2026-11-08T22:44:55.073586+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600009/103000235/
-2026-11-08T22:44:55.073586+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600014/110500238/
-2026-11-08T22:44:55.073586+00:00	https://www.theguardian.com/books/picture/2026/nov/08/tom-gauld-on-prompts-for-a-cartoon-about-artificial-intelligence-and-writing-cartoon
-2026-11-08T22:44:55.073586+00:00	https://www.theguardian.com/technology/2026/nov/08/ai-clog-public-bodies-local-authorities-onslaught-chatbot-generated-correspondence
-2026-11-08T22:44:55.073586+00:00	https://www.tmtpost.com/8197608.html
-2026-11-08T22:44:55.073586+00:00	https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic
 2026-11-10T02:07:03.137876+00:00	https://ai.watch.impress.co.jp/docs/serial/glossary/2154735.html
 2026-11-10T02:07:03.137876+00:00	https://www.leiphone.com/category/zaobao/Z2uc8AJRp0PQO7Kb.html
 2026-11-10T02:07:03.137876+00:00	https://ai.watch.impress.co.jp/docs/news/2155008.html
@@ -215,3 +208,10 @@
 2026-12-08T20:19:15.404771+00:00	https://www.theguardian.com/technology/2026/dec/08/nick-clegg-muse-children-ministers-urgent-ai-chatbots-dupe-users
 2026-12-08T20:19:15.404771+00:00	https://www.theguardian.com/technology/2026/dec/08/ai-chatgpt-relationships-break-up-advice
 2026-12-08T20:19:15.404771+00:00	https://ai.watch.impress.co.jp/docs/news/2162876.html
+2026-12-09T20:19:15.811494+00:00	https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html
+2026-12-09T20:19:15.811494+00:00	https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees
+2026-12-09T20:19:15.811494+00:00	https://www.theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute
+2026-12-09T20:19:15.811494+00:00	https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/
+2026-12-09T20:19:15.811494+00:00	https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/
+2026-12-09T20:19:15.811494+00:00	https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+2026-12-09T20:19:15.811494+00:00	https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html
