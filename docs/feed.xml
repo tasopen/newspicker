@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 10 Dec 2026 05:19:15 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 05:18:58 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-11 05:17:40</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-11_051740.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-11_051740.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 05:18:58 +0900</pubDate>
+      <description>おはようございます。12月11日のワールド AI ニュースです。Anthropic向けの巨大データセンター建設が資金難により一時中断されたほか、企業向けコーディング分野におけるClaudeの圧倒的なシェアや、日本企業での開発完了数1.8倍という具体的な成果など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-11_051740.mp3" type="audio/mpeg" length="3429932" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-11_051740.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:34</itunes:duration>
+      <itunes:summary>おはようございます。12月11日のワールド AI ニュースです。Anthropic向けの巨大データセンター建設が資金難により一時中断されたほか、企業向けコーディング分野におけるClaudeの圧倒的なシェアや、日本企業での開発完了数1.8倍という具体的な成果など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-10 05:17:43</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-10_051743.mp3</link>
