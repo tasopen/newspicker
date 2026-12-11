@@ -208,3 +208,10 @@
 2026-12-10T20:18:58.086401+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03840/121000006/
 2026-12-10T20:18:58.086401+00:00	https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing
 2026-12-10T20:18:58.086401+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020800017/113001541/
+2026-12-11T20:19:13.899802+00:00	https://ai.watch.impress.co.jp/docs/news/2163985.html
+2026-12-11T20:19:13.899802+00:00	https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks
+2026-12-11T20:19:13.899802+00:00	https://www.itmedia.co.jp/news/article/2612/11/2000003946/
+2026-12-11T20:19:13.899802+00:00	https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants
+2026-12-11T20:19:13.899802+00:00	https://www.leiphone.com/category/zaobao/NeeT49BTw9rrasEc.html
+2026-12-11T20:19:13.899802+00:00	https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode
+2026-12-11T20:19:13.899802+00:00	https://venturebeat.com/security/everything-we-know-so-far-about-anthropics-powerful-internal-model-7

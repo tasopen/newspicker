@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 11 Dec 2026 05:18:58 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:19:13 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-12 05:17:34</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-12_051734.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-12_051734.mp3</guid>
+      <pubDate>Sat, 12 Dec 2026 05:19:13 +0900</pubDate>
+      <description>おはようございます。12月12日のワールド AI ニュースです。OpenAIが音声や映像を直接認識する最新フラッグシップモデルを発表したほか、豪州でAI悪用とみられる大規模サイバー攻撃が相次ぐ事態や、米議会による中国企業のAI計算資源へのアクセス制限の動きなど、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-12_051734.mp3" type="audio/mpeg" length="4154540" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-12_051734.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:19</itunes:duration>
+      <itunes:summary>おはようございます。12月12日のワールド AI ニュースです。OpenAIが音声や映像を直接認識する最新フラッグシップモデルを発表したほか、豪州でAI悪用とみられる大規模サイバー攻撃が相次ぐ事態や、米議会による中国企業のAI計算資源へのアクセス制限の動きなど、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-11 05:17:40</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-11_051740.mp3</link>
