@@ -1,10 +1,3 @@
-2026-11-12T20:19:37.662326+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02737/110900070/
-2026-11-12T20:19:37.662326+00:00	https://www.theguardian.com/technology/2026/nov/12/jensen-huang-built-an-ai-kingdom-now-hes-gone-will-nvidias-ramparts-be-breached
-2026-11-12T20:19:37.662326+00:00	https://www.leiphone.com/category/ai/b3ASOkGmqznTQWCH.html
-2026-11-12T20:19:37.662326+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03708/092900010/
-2026-11-12T20:19:37.662326+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03065/111100023/
-2026-11-12T20:19:37.662326+00:00	https://ai.watch.impress.co.jp/docs/news/2152774.html
-2026-11-12T20:19:37.662326+00:00	https://ai.watch.impress.co.jp/docs/news/2155674.html
 2026-11-13T20:19:32.510166+00:00	https://ai.watch.impress.co.jp/docs/news/2156397.html
 2026-11-13T20:19:32.510166+00:00	https://ai.watch.impress.co.jp/docs/news/2156284.html
 2026-11-13T20:19:32.510166+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00001/12174/
@@ -215,3 +208,10 @@
 2026-12-12T20:18:52.449757+00:00	https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video
 2026-12-12T20:18:52.449757+00:00	https://www.theguardian.com/technology/2026/dec/12/jensen-huang-affair-china-inquiry
 2026-12-12T20:18:52.449757+00:00	https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+2026-12-13T20:19:04.075805+00:00	https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/
+2026-12-13T20:19:04.075805+00:00	https://ainow.ai/2026/12/14/278675/?utm_source=rss&utm_medium=rss&utm_campaign=%25e3%2583%259e%25e3%2583%25ab%25e3%2583%2581%25e3%2582%25a8%25e3%2583%25bc%25e3%2582%25b8%25e3%2582%25a7%25e3%2583%25b3%25e3%2583%2588%25e3%2581%25a8%25e3%2581%25af%25ef%25bc%259f%25e3%2582%25b7%25e3%2583%25b3%25e3%2582%25b0%25e3%2583%25ab%25e3%2581%25a8%25e3%2581%25ae%25e9%2581%2595%25e3%2581%2584%25e3%2582%2584%25e4%25bb%2595
+2026-12-13T20:19:04.075805+00:00	https://www.qbitai.com/2026/12/516837.html
+2026-12-13T20:19:04.075805+00:00	https://www.qbitai.com/2026/12/516751.html
+2026-12-13T20:19:04.075805+00:00	https://www.qbitai.com/2026/12/516739.html
+2026-12-13T20:19:04.075805+00:00	https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
+2026-12-13T20:19:04.075805+00:00	https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned
