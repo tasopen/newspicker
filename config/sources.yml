@@ -51,10 +51,6 @@ rss_feeds:
   url: https://www.qbitai.com/feed
   language: zh
   weight: 1.2
-- name: The Guardian - Artificial Intelligence
-  url: https://www.theguardian.com/technology/artificialintelligenceai/rss
-  language: en
-  weight: 1.3
 - name: ZDNet - Artificial Intelligence
   url: https://www.zdnet.com/topic/artificial-intelligence/rss.xml
   language: en
