@@ -1,10 +1,3 @@
-2026-11-13T20:19:32.510166+00:00	https://ai.watch.impress.co.jp/docs/news/2156397.html
-2026-11-13T20:19:32.510166+00:00	https://ai.watch.impress.co.jp/docs/news/2156284.html
-2026-11-13T20:19:32.510166+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00001/12174/
-2026-11-13T20:19:32.510166+00:00	https://ai.watch.impress.co.jp/docs/news/2156132.html
-2026-11-13T20:19:32.510166+00:00	https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/
-2026-11-13T20:19:32.510166+00:00	https://www.leiphone.com/category/ai/lpK3LQWqmpZP8jcG.html
-2026-11-13T20:19:32.510166+00:00	https://techcrunch.com/2026/11/13/chatgpts-new-wallet-lets-ai-agents-shop-and-check-out-for-you/
 2026-11-14T20:19:19.146638+00:00	https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet
 2026-11-14T20:19:19.146638+00:00	https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
 2026-11-14T20:19:19.146638+00:00	https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview
@@ -215,3 +208,10 @@
 2026-12-13T20:19:04.075805+00:00	https://www.qbitai.com/2026/12/516739.html
 2026-12-13T20:19:04.075805+00:00	https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/
 2026-12-13T20:19:04.075805+00:00	https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned
+2026-12-14T20:19:04.345641+00:00	https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/
+2026-12-14T20:19:04.345641+00:00	https://www.theverge.com/tech/1055733/google-gemini-ai-agent
+2026-12-14T20:19:04.345641+00:00	https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+2026-12-14T20:19:04.345641+00:00	https://www.leiphone.com/category/zaobao/UAfKAYOoskm1ggWJ.html
+2026-12-14T20:19:04.345641+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00138/121102166/
+2026-12-14T20:19:04.345641+00:00	https://ai.watch.impress.co.jp/docs/news/2164540.html
+2026-12-14T20:19:04.345641+00:00	https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html
