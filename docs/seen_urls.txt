@@ -1,10 +1,3 @@
-2026-11-14T20:19:19.146638+00:00	https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet
-2026-11-14T20:19:19.146638+00:00	https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/
-2026-11-14T20:19:19.146638+00:00	https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview
-2026-11-14T20:19:19.146638+00:00	https://www.theguardian.com/australia-news/2026/nov/15/art-over-profit-ai-policy-debate-andrew-mclachlan
-2026-11-14T20:19:19.146638+00:00	https://www.theguardian.com/business/2026/nov/14/young-people-shut-out-of-work-ai
-2026-11-14T20:19:19.146638+00:00	https://www.theguardian.com/books/ng-interactive/2026/nov/14/its-like-the-wild-west-how-ai-has-rocked-the-literary-world
-2026-11-14T20:19:19.146638+00:00	https://techcrunch.com/2026/11/14/asian-governments-react-to-nvidia-ceo-jensen-huangs-exit/
 2026-11-15T20:20:18.049920+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03826/111000001/
 2026-11-15T20:20:18.049920+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00001/12175/
 2026-11-15T20:20:18.049920+00:00	https://www.theguardian.com/commentisfree/2026/nov/16/is-the-ai-job-apocalypse-finally-here-the-evidence-suggests-otherwise
@@ -215,3 +208,10 @@
 2026-12-14T20:19:04.345641+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00138/121102166/
 2026-12-14T20:19:04.345641+00:00	https://ai.watch.impress.co.jp/docs/news/2164540.html
 2026-12-14T20:19:04.345641+00:00	https://www.leiphone.com/category/ai/kyI7siv2J6d4y6wE.html
+2026-12-15T15:10:16.349419+00:00	https://www.leiphone.com/category/industrynews/LaXTY414FNBasGsY.html
+2026-12-15T15:10:16.349419+00:00	https://ai.watch.impress.co.jp/docs/news/2164905.html
+2026-12-15T15:10:16.349419+00:00	https://ai.watch.impress.co.jp/docs/news/2164882.html
+2026-12-15T15:10:16.349419+00:00	https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html
+2026-12-15T15:10:16.349419+00:00	https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/
+2026-12-15T15:10:16.349419+00:00	https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime
+2026-12-15T15:10:16.349419+00:00	https://www.itmedia.co.jp/news/article/2612/15/2000004030/

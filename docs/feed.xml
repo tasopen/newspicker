@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 15 Dec 2026 05:19:04 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 00:10:16 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-16 00:08:44</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-16_000844.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-16_000844.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 00:10:16 +0900</pubDate>
+      <description>おはようございます。12月16日のワールド AI ニュースです。OpenAIがパソコンを画面認識と音声でリアルタイム操作する新機能Skydive（スカイダイブ）を発表したほか、触覚を統合したフィジカルAI基盤モデルTouchWAM（タッチワム）の登場や、中国発の高度な全二重対話システムの進化など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-16_000844.mp3" type="audio/mpeg" length="4298924" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-16_000844.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:28</itunes:duration>
+      <itunes:summary>おはようございます。12月16日のワールド AI ニュースです。OpenAIがパソコンを画面認識と音声でリアルタイム操作する新機能Skydive（スカイダイブ）を発表したほか、触覚を統合したフィジカルAI基盤モデルTouchWAM（タッチワム）の登場や、中国発の高度な全二重対話システムの進化など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-15 05:17:39</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-15_051739.mp3</link>
