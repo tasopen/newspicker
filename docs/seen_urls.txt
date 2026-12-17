@@ -208,3 +208,10 @@
 2026-12-16T20:20:48.109663+00:00	https://ai.watch.impress.co.jp/docs/news/2165312.html
 2026-12-16T20:20:48.109663+00:00	https://www.leiphone.com/category/zaobao/xUNvYQjDTaQshPGn.html
 2026-12-16T20:20:48.109663+00:00	https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours
+2026-12-17T20:19:17.734037+00:00	https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html
+2026-12-17T20:19:17.734037+00:00	https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40
+2026-12-17T20:19:17.734037+00:00	https://www.itmedia.co.jp/news/article/2612/17/2000004107/
+2026-12-17T20:19:17.734037+00:00	https://ai.watch.impress.co.jp/docs/news/2165676.html
+2026-12-17T20:19:17.734037+00:00	https://ai.watch.impress.co.jp/docs/news/2165678.html
+2026-12-17T20:19:17.734037+00:00	https://ai.watch.impress.co.jp/docs/news/2165572.html
+2026-12-17T20:19:17.734037+00:00	https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/
