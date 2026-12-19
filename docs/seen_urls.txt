@@ -1,10 +1,3 @@
-2026-11-18T20:32:44.863670+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02653/111300088/
-2026-11-18T20:32:44.863670+00:00	https://www.theguardian.com/science/2026/nov/18/cambridge-word-of-the-year-human
-2026-11-18T20:32:44.863670+00:00	https://www.zdnet.com/innovation/microsoft-ai-coding-model-rivals-claude-opus-5-5-ignite/
-2026-11-18T20:32:44.863670+00:00	https://www.theverge.com/ai-artificial-intelligence/1036549/nvidia-amd-earnings-fall-2026-chips-pause-frontier-models
-2026-11-18T20:32:44.863670+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00138/111302150/
-2026-11-18T20:32:44.863670+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02893/111700018/
-2026-11-18T20:32:44.863670+00:00	https://ai.watch.impress.co.jp/docs/news/2157437.html
 2026-11-19T20:29:58.728101+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00682/111700221/
 2026-11-19T20:29:58.728101+00:00	https://www.theguardian.com/commentisfree/2026/nov/19/tech-workers-quit-jobs-raise-alarm-worry-ai-humanity-autocracies
 2026-11-19T20:29:58.728101+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03671/111600012/
@@ -215,3 +208,10 @@
 2026-12-18T20:19:28.394649+00:00	https://ai.watch.impress.co.jp/docs/news/2165883.html
 2026-12-18T20:19:28.394649+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100112/120900153/
 2026-12-18T20:19:28.394649+00:00	https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+2026-12-19T20:18:44.767981+00:00	https://www.tmtpost.com/8246516.html
+2026-12-19T20:18:44.767981+00:00	https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+2026-12-19T20:18:44.767981+00:00	https://www.itmedia.co.jp/news/article/2612/19/2000004206/
+2026-12-19T20:18:44.767981+00:00	https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control
+2026-12-19T20:18:44.767981+00:00	https://www.itmedia.co.jp/news/article/2612/19/2000004199/
+2026-12-19T20:18:44.767981+00:00	https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/
+2026-12-19T20:18:44.767981+00:00	https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html

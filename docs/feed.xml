@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sat, 19 Dec 2026 05:19:28 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:18:44 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-20 05:17:38</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-20_051738.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-20_051738.mp3</guid>
+      <pubDate>Sun, 20 Dec 2026 05:18:44 +0900</pubDate>
+      <description>おはようございます。12月20日のワールド AI ニュースです。OpenAIが見る・聞く・話すを同時にこなす最新の全二重音声モデルを発表したほか、中国の地平線（ホライズン）による自動運転基盤技術の刷新や、Anthropicの開発ペースを巡る激しい議論など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-20_051738.mp3" type="audio/mpeg" length="3325484" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-20_051738.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:27</itunes:duration>
+      <itunes:summary>おはようございます。12月20日のワールド AI ニュースです。OpenAIが見る・聞く・話すを同時にこなす最新の全二重音声モデルを発表したほか、中国の地平線（ホライズン）による自動運転基盤技術の刷新や、Anthropicの開発ペースを巡る激しい議論など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-19 05:17:37</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-19_051737.mp3</link>
