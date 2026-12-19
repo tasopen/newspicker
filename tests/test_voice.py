@@ -3,15 +3,18 @@ from __future__ import annotations
 
 import unittest
 
+from google.genai import errors
+
 from agents.voice import (
-    _build_tts_prompt,
+    _build_tts_contents,
     _clean_text_for_tts,
     _format_tts_prompt_block,
     _is_retryable_exception,
+    _load_tts_style,
+    _prepare_tts_script,
     _sanitize_text_for_tts,
     _tts_input_diagnostics,
 )
-from google.genai import errors
 
 
 class CleanTextForTtsTests(unittest.TestCase):
@@ -103,24 +106,57 @@ class RetryableExceptionTests(unittest.TestCase):
         self.assertFalse(_is_retryable_exception(RuntimeError("boom")))
 
 
-class BuildTtsPromptTests(unittest.TestCase):
-    def test_contains_request_id_persona_and_clean_script(self) -> None:
-        prompt = _build_tts_prompt("abc123", "PERSONA\n", "今日のニュースです。")
+class PrepareTtsScriptTests(unittest.TestCase):
+    def test_disabled_conversion_preserves_description_and_reading(self) -> None:
+        script = "ソフトウェア開発を手掛ける開普雲（カイプーユン）が、四川省の国有投資プラットフォームである四川発展（しせんはってん）と連携し、"
+        self.assertEqual(_prepare_tts_script(script, {"furigana_conversion": False}), script)
 
-        self.assertTrue(
-            prompt.startswith("[request_id=abc123]\nPERSONA\n今日のニュースです。")
-        )
+    def test_enabled_or_missing_setting_keeps_existing_conversion(self) -> None:
+        for meta in ({"furigana_conversion": True}, {}):
+            with self.subTest(meta=meta):
+                self.assertEqual(_prepare_tts_script("開普雲（カイプーユン）", meta), "カイプーユン")
 
-    def test_prompt_block_embeds_prompt_verbatim(self) -> None:
-        prompt = _build_tts_prompt("abc123", "PERSONA\n", "今日のニュースです。")
-        block = _format_tts_prompt_block(prompt, "abc123")
+
+class BuildTtsContentsTests(unittest.TestCase):
+    def test_returns_single_part_with_script_and_style(self) -> None:
+        contents = _build_tts_contents("今日のニュースです。", "落ち着いた、やや速め")
+
+        self.assertEqual(len(contents), 1)
+        self.assertEqual(contents[0].text, "今日のニュースです。")
+        self.assertIsNotNone(contents[0].speech_metadata)
+        assert contents[0].speech_metadata is not None
+        self.assertEqual(contents[0].speech_metadata.style, "落ち着いた、やや速め")
+
+    def test_text_does_not_contain_instruction_markers(self) -> None:
+        contents = _build_tts_contents("今日のニュースです。", "明るい女性パーソナリティ")
+        text = contents[0].text
+        self.assertIsNotNone(text)
+        assert text is not None
+
+        for marker in ("#指示", "指示内容", "request_id"):
+            with self.subTest(marker=marker):
+                self.assertNotIn(marker, text)
+
+    def test_prompt_block_embeds_script_verbatim(self) -> None:
+        script = "今日のニュースです。"
+        block = _format_tts_prompt_block(script, "abc123")
 
         self.assertIn("request_id=abc123", block)
-        self.assertIn(f"chars={len(prompt)}", block)
+        self.assertIn(f"chars={len(script)}", block)
         self.assertIn("----- TTS PROMPT BEGIN -----", block)
         self.assertIn("----- TTS PROMPT END -----", block)
-        # プロンプト本文は加工されずにそのまま含まれる
-        self.assertIn(prompt, block)
+        # 台本は加工されずにそのまま含まれる
+        self.assertIn(script, block)
+
+
+class LoadTtsStyleTests(unittest.TestCase):
+    def test_returns_stripped_style(self) -> None:
+        self.assertEqual(_load_tts_style({"tts_style": "  明るい  "}), "明るい")
+
+    def test_missing_or_blank_style_raises(self) -> None:
+        for meta in ({}, {"tts_style": ""}, {"tts_style": "   "}, {"tts_style": None}):
+            with self.subTest(meta=meta), self.assertRaises(ValueError):
+                _load_tts_style(meta)
 
 
 if __name__ == "__main__":
