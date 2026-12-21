@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 21 Dec 2026 05:18:48 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 05:19:20 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-22 05:17:34</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-22_051734.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-22_051734.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 05:19:20 +0900</pubDate>
+      <description>おはようございます。12月22日のワールド AI ニュースです。Googleで計算資源の配分を巡り中核研究者が相次いで離脱した内幕が明らかになったほか、Metaによる手元のパソコンで動く最新エージェントモデルの公開や、Anthropicによる科学的仮説の自律生成など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-22_051734.mp3" type="audio/mpeg" length="3647276" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-22_051734.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:47</itunes:duration>
+      <itunes:summary>おはようございます。12月22日のワールド AI ニュースです。Googleで計算資源の配分を巡り中核研究者が相次いで離脱した内幕が明らかになったほか、Metaによる手元のパソコンで動く最新エージェントモデルの公開や、Anthropicによる科学的仮説の自律生成など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-21 05:17:38</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-21_051738.mp3</link>

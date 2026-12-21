@@ -1,10 +1,3 @@
-2026-11-20T20:19:46.889194+00:00	https://www.leiphone.com/category/ai/0u1BjHIMazUFuNZc.html
-2026-11-20T20:19:46.889194+00:00	https://ai.watch.impress.co.jp/docs/news/2158202.html
-2026-11-20T20:19:46.889194+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600009/111100236/
-2026-11-20T20:19:46.889194+00:00	https://xtech.nikkei.com/atcl/nxt/mag/nc/18/020600007/111600230/
-2026-11-20T20:19:46.889194+00:00	https://www.theguardian.com/sport/2026/nov/20/cricket-rogue-robots-tech-billionaires-artificial-intelligence
-2026-11-20T20:19:46.889194+00:00	https://www.theguardian.com/news/video/2026/nov/20/is-claude-creator-anthropic-really-worth-15-trillion-the-latest
-2026-11-20T20:19:46.889194+00:00	https://www.theguardian.com/news/audio/2026/nov/20/anthropic-1-trillion-valuation-the-latest
 2026-11-21T20:19:41.390081+00:00	https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai
 2026-11-21T20:19:41.390081+00:00	https://www.theguardian.com/technology/ng-interactive/2026/nov/21/shaking-crying-trouble-breathing-breaking-up-with-ai-companions
 2026-11-21T20:19:41.390081+00:00	https://www.theguardian.com/commentisfree/2026/nov/21/silicon-valleys-ai-soul-search
@@ -215,3 +208,10 @@
 2026-12-20T20:18:48.801411+00:00	https://www.leiphone.com/category/transportation/9lUXiyw7BPwon4cU.html
 2026-12-20T20:18:48.801411+00:00	https://www.tmtpost.com/8246828.html
 2026-12-20T20:18:48.801411+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02156/120200434/
+2026-12-21T20:19:20.361731+00:00	https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html
+2026-12-21T20:19:20.361731+00:00	https://www.leiphone.com/category/ai/4fBejWZ3l4kpvyZh.html
+2026-12-21T20:19:20.361731+00:00	https://ai.watch.impress.co.jp/docs/news/2166557.html
+2026-12-21T20:19:20.361731+00:00	https://venturebeat.com/technology/metas-muse-glimmer-1-5-brings-offline-ai-coding-agents-to-a-32gb-macbook-pro-and-high-end-windows-pcs
+2026-12-21T20:19:20.361731+00:00	https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
+2026-12-21T20:19:20.361731+00:00	https://ai.watch.impress.co.jp/docs/news/2166509.html
+2026-12-21T20:19:20.361731+00:00	https://ai.watch.impress.co.jp/docs/news/2166454.html
