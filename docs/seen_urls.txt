@@ -1,10 +1,3 @@
-2026-11-21T20:19:41.390081+00:00	https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai
-2026-11-21T20:19:41.390081+00:00	https://www.theguardian.com/technology/ng-interactive/2026/nov/21/shaking-crying-trouble-breathing-breaking-up-with-ai-companions
-2026-11-21T20:19:41.390081+00:00	https://www.theguardian.com/commentisfree/2026/nov/21/silicon-valleys-ai-soul-search
-2026-11-21T20:19:41.390081+00:00	https://venturebeat.com/technology/thinking-machines-wows-with-inkling-2-mini-looped-transformer-model-that-runs-locally-on-laptops
-2026-11-21T20:19:41.390081+00:00	https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/
-2026-11-21T20:19:41.390081+00:00	https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/
-2026-11-21T20:19:41.390081+00:00	https://www.qbitai.com/2026/11/511779.html
 2026-11-22T20:19:31.818443+00:00	https://www.theguardian.com/us-news/2026/nov/22/jensen-huang-nvidia-john-kennedy
 2026-11-22T20:19:31.818443+00:00	https://www.theguardian.com/commentisfree/2026/nov/22/why-i-wont-leave-mathematics-despite-ai-solving-centuries-old-problems
 2026-11-22T20:19:31.818443+00:00	https://www.leiphone.com/category/zaobao/qb1uol6hKvK6pRgF.html
@@ -215,3 +208,10 @@
 2026-12-21T20:19:20.361731+00:00	https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/
 2026-12-21T20:19:20.361731+00:00	https://ai.watch.impress.co.jp/docs/news/2166509.html
 2026-12-21T20:19:20.361731+00:00	https://ai.watch.impress.co.jp/docs/news/2166454.html
+2026-12-22T20:19:10.738864+00:00	https://www.leiphone.com/category/zaobao/ngK1a9he9WQ7bCc5.html
+2026-12-22T20:19:10.738864+00:00	https://www.leiphone.com/category/industrynews/dulffahLWHrqpBJp.html
+2026-12-22T20:19:10.738864+00:00	https://www.leiphone.com/category/transportation/EGamxwzud7CvVruP.html
+2026-12-22T20:19:10.738864+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03828/121700018/
+2026-12-22T20:19:10.738864+00:00	https://ai.watch.impress.co.jp/docs/news/2166918.html
+2026-12-22T20:19:10.738864+00:00	https://ai.watch.impress.co.jp/docs/news/2166804.html
+2026-12-22T20:19:10.738864+00:00	https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/

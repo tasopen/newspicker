@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Tue, 22 Dec 2026 05:19:20 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 05:19:10 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-23 05:17:39</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-23_051739.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-23_051739.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 05:19:10 +0900</pubDate>
+      <description>おはようございます。12月23日のワールド AI ニュースです。Anthropicが性能を大幅に引き上げた最新モデルを発表したほか、MetaによるAIエージェント同士が自律対話する新機能の公開や、日本政府による先端半導体とモデル開発への巨額支援など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-23_051739.mp3" type="audio/mpeg" length="3426476" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-23_051739.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:34</itunes:duration>
+      <itunes:summary>おはようございます。12月23日のワールド AI ニュースです。Anthropicが性能を大幅に引き上げた最新モデルを発表したほか、MetaによるAIエージェント同士が自律対話する新機能の公開や、日本政府による先端半導体とモデル開発への巨額支援など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-22 05:17:34</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-22_051734.mp3</link>
