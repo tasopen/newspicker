@@ -1,10 +1,3 @@
-2026-11-22T20:19:31.818443+00:00	https://www.theguardian.com/us-news/2026/nov/22/jensen-huang-nvidia-john-kennedy
-2026-11-22T20:19:31.818443+00:00	https://www.theguardian.com/commentisfree/2026/nov/22/why-i-wont-leave-mathematics-despite-ai-solving-centuries-old-problems
-2026-11-22T20:19:31.818443+00:00	https://www.leiphone.com/category/zaobao/qb1uol6hKvK6pRgF.html
-2026-11-22T20:19:31.818443+00:00	https://www.theguardian.com/australia-news/2026/nov/23/datacentre-bosses-met-australian-state-premiers-and-ministers-almost-120-times-in-three-years-analysis-finds
-2026-11-22T20:19:31.818443+00:00	https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/
-2026-11-22T20:19:31.818443+00:00	https://www.leiphone.com/category/transportation/QtQ2DYWViqwYNbhu.html
-2026-11-22T20:19:31.818443+00:00	https://www.leiphone.com/category/transportation/fhogNEQ0PWQ74TGa.html
 2026-11-23T20:19:21.672451+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03832/111300001/
 2026-11-23T20:19:21.672451+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03796/101400001/
 2026-11-23T20:19:21.672451+00:00	https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/
@@ -215,3 +208,10 @@
 2026-12-22T20:19:10.738864+00:00	https://ai.watch.impress.co.jp/docs/news/2166918.html
 2026-12-22T20:19:10.738864+00:00	https://ai.watch.impress.co.jp/docs/news/2166804.html
 2026-12-22T20:19:10.738864+00:00	https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
+2026-12-23T20:18:46.605588+00:00	https://ai.watch.impress.co.jp/docs/news/2167447.html
+2026-12-23T20:18:46.605588+00:00	https://www.leiphone.com/category/academic/4AuZH3KgnpyDQPM5.html
+2026-12-23T20:18:46.605588+00:00	https://www.leiphone.com/category/zaobao/uJG3G51FekyGhwXa.html
+2026-12-23T20:18:46.605588+00:00	https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now
+2026-12-23T20:18:46.605588+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00849/00206/
+2026-12-23T20:18:46.605588+00:00	https://ai.watch.impress.co.jp/docs/news/2167297.html
+2026-12-23T20:18:46.605588+00:00	https://ai.watch.impress.co.jp/docs/news/2167293.html
