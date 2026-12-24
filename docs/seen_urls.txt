@@ -1,10 +1,3 @@
-2026-11-23T20:19:21.672451+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03832/111300001/
-2026-11-23T20:19:21.672451+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/03796/101400001/
-2026-11-23T20:19:21.672451+00:00	https://www.zdnet.com/innovation/ai-chatbots-terrorist-attack-plans-us-government-test/
-2026-11-23T20:19:21.672451+00:00	https://www.leiphone.com/category/ai/MR1Osv9r2Rtr4V7F.html
-2026-11-23T20:19:21.672451+00:00	https://www.leiphone.com/category/ai/c9ZMpnn48OtWzF0Z.html
-2026-11-23T20:19:21.672451+00:00	https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/
-2026-11-23T20:19:21.672451+00:00	https://www.itmedia.co.jp/news/article/2611/23/2000003394/
 2026-11-24T20:19:28.140255+00:00	https://www.leiphone.com/category/zaobao/Ao31dQuXPBTU7qpK.html
 2026-11-24T20:19:28.140255+00:00	https://www.theguardian.com/technology/2026/nov/24/meta-launches-muse-uk-ai-agent-do-christmas-shopping
 2026-11-24T20:19:28.140255+00:00	https://www.theguardian.com/technology/2026/nov/24/have-you-downloaded-metas-ai-assistant-muse-or-do-you-plan-to
@@ -215,3 +208,10 @@
 2026-12-23T20:18:46.605588+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00849/00206/
 2026-12-23T20:18:46.605588+00:00	https://ai.watch.impress.co.jp/docs/news/2167297.html
 2026-12-23T20:18:46.605588+00:00	https://ai.watch.impress.co.jp/docs/news/2167293.html
+2026-12-24T20:18:55.480605+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/00692/122400206/
+2026-12-24T20:18:55.480605+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02737/121900073/
+2026-12-24T20:18:55.480605+00:00	https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/
+2026-12-24T20:18:55.480605+00:00	https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+2026-12-24T20:18:55.480605+00:00	https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes
+2026-12-24T20:18:55.480605+00:00	https://www.itmedia.co.jp/news/article/2612/24/2000004346/
+2026-12-24T20:18:55.480605+00:00	https://xtech.nikkei.com/atcl/nxt/column/18/02928/122100129/

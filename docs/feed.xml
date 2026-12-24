@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Thu, 24 Dec 2026 05:18:46 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:18:55 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-25 05:17:43</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-25_051743.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-25_051743.mp3</guid>
+      <pubDate>Fri, 25 Dec 2026 05:18:55 +0900</pubDate>
+      <description>おはようございます。12月25日のワールド AI ニュースです。巨大AI企業への計算資源集中が科学界に落とす影が議論を呼んでいるほか、Metaの著作権訴訟で明かされた社内の本音や、同社のAIエージェントによる日本市場攻勢など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-25_051743.mp3" type="audio/mpeg" length="3257516" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-25_051743.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:23</itunes:duration>
+      <itunes:summary>おはようございます。12月25日のワールド AI ニュースです。巨大AI企業への計算資源集中が科学界に落とす影が議論を呼んでいるほか、Metaの著作権訴訟で明かされた社内の本音や、同社のAIエージェントによる日本市場攻勢など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-24 05:17:50</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-24_051750.mp3</link>
