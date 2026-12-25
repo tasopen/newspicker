@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 25 Dec 2026 05:18:55 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 05:19:15 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-26 05:18:01</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-26_051801.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-26_051801.mp3</guid>
+      <pubDate>Sat, 26 Dec 2026 05:19:15 +0900</pubDate>
+      <description>おはようございます。12月26日のワールド AI ニュースです。OpenAIが編集可能な3Dアニメーション制作技術のプレビューを公開したほか、AWSによる数学的証明でAIエージェントの暴走を防ぐ新技術や、Anthropicが進める人類知識のコード化プロジェクトなど、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-26_051801.mp3" type="audio/mpeg" length="3511724" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-26_051801.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:39</itunes:duration>
+      <itunes:summary>おはようございます。12月26日のワールド AI ニュースです。OpenAIが編集可能な3Dアニメーション制作技術のプレビューを公開したほか、AWSによる数学的証明でAIエージェントの暴走を防ぐ新技術や、Anthropicが進める人類知識のコード化プロジェクトなど、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-25 05:17:43</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-25_051743.mp3</link>
