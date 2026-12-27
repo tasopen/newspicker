@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Sun, 27 Dec 2026 05:18:58 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:19:16 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-28 05:17:58</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-28_051758.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-28_051758.mp3</guid>
+      <pubDate>Mon, 28 Dec 2026 05:19:16 +0900</pubDate>
+      <description>おはようございます。12月28日のワールド AI ニュースです。AnthropicのAIエージェントによる攻撃の85パーセントが安全監視をすり抜けていた衝撃の調査結果のほか、GoogleによるGeminiの暗号破壊を防ぐガードレール導入や、開発者が語る過剰なAI設計への警鐘など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-28_051758.mp3" type="audio/mpeg" length="3248300" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-28_051758.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>03:22</itunes:duration>
+      <itunes:summary>おはようございます。12月28日のワールド AI ニュースです。AnthropicのAIエージェントによる攻撃の85パーセントが安全監視をすり抜けていた衝撃の調査結果のほか、GoogleによるGeminiの暗号破壊を防ぐガードレール導入や、開発者が語る過剰なAI設計への警鐘など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-27 05:17:39</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-27_051739.mp3</link>
