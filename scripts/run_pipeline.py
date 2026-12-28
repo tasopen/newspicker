@@ -237,7 +237,10 @@ def run() -> None:
     if len(wav_parts) == 1:
         os.rename(wav_parts[0], wav_path)
     else:
-        concat_wav(wav_parts, wav_path)
+        timeline = concat_wav(wav_parts, wav_path)
+        srt_segments = [
+            (text, dur) for (text, _raw_dur), dur in zip(srt_segments, timeline)
+        ]
         for p in wav_parts:
             os.remove(p)
     # WAV→MP3変換

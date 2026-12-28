@@ -259,7 +259,29 @@ uv run python -m unittest tests.test_announcements -v
 | `log_tts_input` | `false` | `true` のとき、TTS に送信した style と台本全文を `----- TTS PROMPT BEGIN/END -----` で囲んでログ出力します（ログ量が増えるため通常は `false` 推奨）。 |
 
 - 台本本文は `text` にそのまま渡し、ペルソナ指示は `speech_metadata.style` に分離しています（`agents/voice.py` の `_build_tts_contents`）。
+- チャンク間は前後の無音を落として 0.4 秒の間を挿入する（`agents/voice_concat.py`）。
 - `--debug` を付けると、実際に送信する style と台本を `<mp3>.tts_prompt.txt` に保存します。
+
+### TTS 音声品質ガード（`tts_duration_guard`）
+
+Gemini TTS が台本を省略・要約したり、余計なフレーズを追加したりするハルシネーションを、追加 API なしで検出する簡易ガードです。TTS に送信した文字数と生成 WAV の再生時間から読み上げ速度（cps）を算出し、想定範囲を外れたチャンクだけを再生成します。
+
+```yaml
+tts_duration_guard:
+  enabled: true
+  expected_chars_per_second: 6.0   # 標準読み上げ速度
+  max_speed_multiplier: 1.3        # 上限倍率（速すぎる＝短すぎる）
+  min_speed_multiplier: 1.3        # 下限倍率（遅すぎる＝長すぎる）
+  min_chars: 80                    # これ未満の短いチャンクは判定対象外
+  max_regenerations: 2             # 異常時の追加生成回数（初回含め最大3回）
+```
+
+- 判定は `cps > expected × max_speed_multiplier`（既定 7.8）または `cps < expected / min_speed_multiplier`（既定 4.62）で `ABNORMAL`。
+- 異常な WAV は破棄し、同じ台本・同じ設定でそのチャンクだけ再生成します。再生成後も異常なら例外でエピソード生成を失敗させ、不完全な音声を公開しません。
+- 文字数は `_prepare_tts_script()` 後の TTS 送信テキスト（空白除く）を基準にします。
+- ログは `[voice][guard] segment=1 chars=277 duration=84860ms cps=3.26 status=OK` 形式。
+- `scripts/run_pipeline.py` と `scripts/regenerate_episode.py` の両方に適用されます。
+- 検出できないケース: 台本と同程度の長さで別内容を読む、一部単語の誤読、ふりがなの二重読みなど（時間ベースの簡易ガードの限界）。
 
 ## 🔁 既存エピソードの再生成
 
@@ -276,13 +298,14 @@ uv run python scripts/regenerate_episode.py docs/episodes/2026-12-18_051746.srt
 ```
 
 - 言語チェック（Gemini）で日本語以外と判定されたセグメントは最大 3 回まで再試行します。
+- TTS 音声品質ガード（`tts_duration_guard`）も適用され、読み上げ速度が異常なセグメントは再生成されます。
 - 再生成後は MP3/SRT を Releases の該当アセットへ `gh release upload episodes-YYYY-MM <files> --clobber` で差し替え、`feed.xml` をコミットして Pages ビルドを確認します。
 - ローカルで実行する場合は `uv run python ...`（または `.venv\Scripts\python.exe`）を使ってください。素の `python` は依存パッケージの無いシステム Python に解決されることがあります。
 
 ## ✅ テスト
 
 ```bash
-uv run python -m unittest tests.test_announcements tests.test_voice tests.test_scout -v
+uv run python -m unittest tests.test_announcements tests.test_voice tests.test_scout tests.test_voice_concat tests.test_pipeline_voice_guard -v
 ```
 
 `tests/` には `__init__.py` が無いため、`unittest discover -s tests` ではなくモジュール名を直接指定して実行します。
@@ -345,6 +368,7 @@ uv run python scripts/run_pipeline.py --debug
 - **TTS ペルソナを `speech_metadata.style` へ移行**: 台本本文にペルソナ指示を混ぜる方式をやめ、`config/podcast_meta.yml` の `tts_style` を `speech_metadata.style` として渡す方式に変更（`agents/voice.py` の `_build_tts_contents`）。指示文の読み上げ漏れを防ぎます。
 - **ふりがな変換の ON/OFF**: `furigana_conversion` で音声合成前の「名称（よみ）」置換を切り替え可能に（newspicker は `false` 運用）。
 - **TTS プロンプトのログ出力**: `log_tts_input: true` で送信した style と台本全文をログに残せるように（既定 `false`）。
+- **TTS 音声品質ガード**: `tts_duration_guard` で TTS 入力文字数と再生時間から読み上げ速度を判定し、短すぎる／長すぎるハルシネーションを検出して該当チャンクのみ再生成（`agents/voice.py` / `scripts/run_pipeline.py` / `scripts/regenerate_episode.py`）。
 - **RSS 取得のタイムアウト**: `agents/scout.py` が `requests.get(timeout=...)` でフィードを取得するようになり、応答しないホストでパイプライン全体が止まる問題を解消。タイムアウトは `config/sources.yml` の `selection.request_timeout_sec`（既定 15 秒）で変更可能。フィードごとに `[scout] fetching/ok/FAIL` を出力します。
 - **深夜到着の schedule をガード**: `schedule` が 05:30 JST より前に届いた場合は前日分の遅延到着とみなして skip し、主系の `workflow_dispatch` に任せます。
 - **Pages ビルドの自動確認**: 日次ワークフローの最後で Pages ビルドの状態を確認し、失敗・stuck の場合は再ビルドを要求します。

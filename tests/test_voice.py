@@ -184,6 +184,18 @@ class TtsDurationGuardTests(unittest.TestCase):
                 result = evaluate_tts_duration_guard(chars, dur_ms)
                 self.assertEqual(result.status, "ABNORMAL")
 
+    def test_too_long_audio_is_abnormal(self) -> None:
+        # ハルシネーションで余計なフレーズが追加され音声が長くなったケース
+        # 277 文字 / 84.86 秒 = 3.26 cps（下限 4.62 cps 未満）
+        result = evaluate_tts_duration_guard(277, 84_860)
+        self.assertEqual(result.status, "ABNORMAL")
+        self.assertAlmostEqual(result.chars_per_second, 3.26, places=2)
+
+    def test_slightly_slow_audio_is_ok(self) -> None:
+        # 300 文字 / 60 秒 = 5.0 cps（下限 4.62 cps 以上）
+        result = evaluate_tts_duration_guard(300, 60_000)
+        self.assertEqual(result.status, "OK")
+
     def test_short_chunk_is_skipped(self) -> None:
         result = evaluate_tts_duration_guard(79, 1_000)
         self.assertEqual(result.status, "SKIPPED")
@@ -198,6 +210,7 @@ class TtsDurationGuardTests(unittest.TestCase):
         self.assertTrue(defaults["enabled"])
         self.assertEqual(defaults["expected_chars_per_second"], 6.0)
         self.assertEqual(defaults["max_speed_multiplier"], 1.3)
+        self.assertEqual(defaults["min_speed_multiplier"], 1.3)
         self.assertEqual(defaults["min_chars"], 80)
         self.assertEqual(defaults["max_regenerations"], 2)
 

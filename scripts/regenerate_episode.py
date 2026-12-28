@@ -345,7 +345,7 @@ def main() -> None:
             if len(wav_parts) == 1:
                 shutil.copyfile(wav_parts[0], full_wav)
             else:
-                concat_wav(wav_parts, full_wav)
+                durations = concat_wav(wav_parts, full_wav)
             with open(full_wav, "rb") as f:
                 _convert_wav_to_mp3(f.read(), mp3_path)
             print(f"[regen] MP3 written: {mp3_path}")

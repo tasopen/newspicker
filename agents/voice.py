@@ -200,6 +200,7 @@ DEFAULT_TTS_DURATION_GUARD: dict = {
     "enabled": True,
     "expected_chars_per_second": 6.0,
     "max_speed_multiplier": 1.3,
+    "min_speed_multiplier": 1.3,
     "min_chars": 80,
     "max_regenerations": 2,
 }
@@ -251,6 +252,10 @@ def evaluate_tts_duration_guard(
 
     duration_ms が 0 以下の場合は正常扱いせず ValueError を送出する。
     min_chars 未満の短いチャンクは判定対象外（SKIPPED）とする。
+
+    上限（速すぎる＝音声が短すぎる）に加え、下限（遅すぎる＝音声が長すぎる）
+    も判定する。後者はハルシネーションで余計なフレーズが追加され音声が
+    長くなったケースを検出するためのもの。
     """
     if duration_ms <= 0:
         raise ValueError(f"duration_ms must be positive: {duration_ms}")
@@ -260,10 +265,15 @@ def evaluate_tts_duration_guard(
         return TtsDurationGuardResult(status="SKIPPED", chars_per_second=0.0)
 
     chars_per_second = character_count / (duration_ms / 1000.0)
-    threshold = float(cfg["expected_chars_per_second"]) * float(
-        cfg["max_speed_multiplier"]
+    expected = float(cfg["expected_chars_per_second"])
+    max_threshold = expected * float(cfg["max_speed_multiplier"])
+    min_multiplier = float(cfg["min_speed_multiplier"])
+    min_threshold = expected / min_multiplier if min_multiplier > 0 else 0.0
+    status = (
+        "ABNORMAL"
+        if chars_per_second > max_threshold or chars_per_second < min_threshold
+        else "OK"
     )
-    status = "ABNORMAL" if chars_per_second > threshold else "OK"
     return TtsDurationGuardResult(
         status=status, chars_per_second=chars_per_second
     )
