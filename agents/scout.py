@@ -4,7 +4,9 @@ RSS フィードから記事を収集し、キーワードスコアで上位N件
 """
 from __future__ import annotations
 
+import html
 import os
+import re
 import time
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
@@ -25,6 +27,9 @@ class Article:
     source: str
     score: float = 0.0
     origin: str = ""
+    clean_summary_len: int = 0
+    needs_grounding: bool = False
+    fact_sheet: str = ""
 
 
 SEEN_URLS_PATH = "docs/seen_urls.txt"
@@ -36,6 +41,21 @@ SEEN_URL_MAX_ENTRIES = 1000
 # feedparser.parse(url) は timeout を渡せず、応答しないホストで
 # 永久にブロックするため、必ず requests 経由で取得する。
 DEFAULT_REQUEST_TIMEOUT_SEC = 15.0
+
+# Grounding 対象判定の既定値（config/sources.yml の selection で上書き可）
+DEFAULT_GROUNDING_MIN_SUMMARY_CHARS = 300
+DEFAULT_GROUNDING_MAX_ARTICLES = 3
+
+_HTML_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _strip_html(text: str) -> str:
+    """HTML タグを除去し、実体参照を復元して空白を正規化する。"""
+    if not text:
+        return ""
+    cleaned = _HTML_TAG_RE.sub(" ", text)
+    cleaned = html.unescape(cleaned)
+    return " ".join(cleaned.split())
 
 # feedparser の既定 UA（TechCrunch などはブラウザ UA を 403 で弾くため、
 # feedparser と同じ UA を使う）。古い feedparser でも動くようフォールバックする。
@@ -161,15 +181,17 @@ def fetch_rss(
         pub = datetime(*pub_struct[:6], tzinfo=UTC)
         if pub < cutoff:
             continue
+        clean_summary = _strip_html(entry.get("summary") or "")
         articles.append(
             Article(
                 title=entry.get("title") or "",
                 url=entry.get("link") or "",
-                summary=entry.get("summary") or "",
+                summary=clean_summary,
                 published_at=pub,
                 source=feed_cfg["name"],
                 score=feed_cfg.get("weight", 1.0),
                 origin="RSS",
+                clean_summary_len=len(clean_summary),
             )
         )
     return articles
@@ -247,6 +269,26 @@ def collect(config_path: str = "config/sources.yml") -> list[Article]:
     skipped = len(all_articles) - len(unique)
     print(f"[scout] {len(all_articles)} fetched → {skipped} skipped (seen) → {len(selected)} selected")
 
+    # Grounding 対象フラグを設定（短い概要の記事のみ、上限付き）
+    selection_cfg = config.get("selection", {})
+    try:
+        min_chars = int(selection_cfg.get("grounding_min_summary_chars", DEFAULT_GROUNDING_MIN_SUMMARY_CHARS))
+    except (TypeError, ValueError):
+        min_chars = DEFAULT_GROUNDING_MIN_SUMMARY_CHARS
+    try:
+        max_grounding = int(selection_cfg.get("grounding_max_articles", DEFAULT_GROUNDING_MAX_ARTICLES))
+    except (TypeError, ValueError):
+        max_grounding = DEFAULT_GROUNDING_MAX_ARTICLES
+
+    candidates = [a for a in selected if a.clean_summary_len < min_chars]
+    if max_grounding >= 0 and len(candidates) > max_grounding:
+        # 概要が短い順（同値ならスコア降順）で上限まで採用
+        candidates.sort(key=lambda a: (a.clean_summary_len, -a.score))
+        candidates = candidates[:max_grounding]
+    for a in candidates:
+        a.needs_grounding = True
+    print(f"[scout] grounding candidates: {len(candidates)} (cap {max_grounding}, min_chars {min_chars})")
+
     # 選択された記事の詳細をログに出力
     print("[scout] Selected articles for script generation:")
     for i, a in enumerate(selected):
@@ -254,6 +296,7 @@ def collect(config_path: str = "config/sources.yml") -> list[Article]:
         print(f"    Title: {a.title}")
         print(f"    Source: [{a.origin}] {a.source}")
         print(f"    Summary: {a.summary[:150].replace(chr(10), ' ')}...")
+        print(f"    clean_summary_len: {a.clean_summary_len} needs_grounding: {a.needs_grounding}")
     return selected
 
 

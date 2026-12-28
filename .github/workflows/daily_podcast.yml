@@ -82,6 +82,7 @@ jobs:
         timeout-minutes: 60
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_FREE: ${{ secrets.GEMINI_API_KEY_FREE }}
         run: |
           set -x
           uv run python scripts/run_pipeline.py

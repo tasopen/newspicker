@@ -80,6 +80,8 @@ selection:
   hours_lookback: 24
   max_per_source: 3
   request_timeout_sec: 15
+  grounding_min_summary_chars: 300
+  grounding_max_articles: 3
 maintenance:
   check_interval_weeks: 1
   max_fail_count: 3
