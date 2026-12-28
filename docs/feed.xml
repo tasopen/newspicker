@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Mon, 28 Dec 2026 05:19:16 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:20:35 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2026-12-29 05:19:11</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-29_051911.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2026-12-29_051911.mp3</guid>
+      <pubDate>Tue, 29 Dec 2026 05:20:35 +0900</pubDate>
+      <description>おはようございます。12月29日のワールド AI ニュースです。OpenAIが数学の未解決難問であるBSD（ビーエスディー）予想の完全証明を主張し論文を公開したほか、Anthropicが抱えるおよそ9009億ドルの巨額な計算資源契約の実態、日本国内における生成AI有料版の利用状況など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-29_051911.mp3" type="audio/mpeg" length="4299308" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-29_051911.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>04:28</itunes:duration>
+      <itunes:summary>おはようございます。12月29日のワールド AI ニュースです。OpenAIが数学の未解決難問であるBSD（ビーエスディー）予想の完全証明を主張し論文を公開したほか、Anthropicが抱えるおよそ9009億ドルの巨額な計算資源契約の実態、日本国内における生成AI有料版の利用状況など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2026-12-28 05:17:58</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2026-12/2026-12-28_051758.mp3</link>
