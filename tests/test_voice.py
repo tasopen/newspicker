@@ -14,6 +14,9 @@ from agents.voice import (
     _prepare_tts_script,
     _sanitize_text_for_tts,
     _tts_input_diagnostics,
+    evaluate_tts_duration_guard,
+    load_tts_duration_guard_config,
+    tts_input_char_count,
 )
 
 
@@ -157,6 +160,66 @@ class LoadTtsStyleTests(unittest.TestCase):
         for meta in ({}, {"tts_style": ""}, {"tts_style": "   "}, {"tts_style": None}):
             with self.subTest(meta=meta), self.assertRaises(ValueError):
                 _load_tts_style(meta)
+
+
+class TtsDurationGuardTests(unittest.TestCase):
+    def test_normal_cases(self) -> None:
+        cases = (
+            (300, 50_000),
+            (300, 40_000),
+            (266, 45_000),
+        )
+        for chars, dur_ms in cases:
+            with self.subTest(chars=chars, dur_ms=dur_ms):
+                result = evaluate_tts_duration_guard(chars, dur_ms)
+                self.assertEqual(result.status, "OK")
+
+    def test_abnormal_cases(self) -> None:
+        cases = (
+            (300, 38_000),
+            (266, 30_000),
+        )
+        for chars, dur_ms in cases:
+            with self.subTest(chars=chars, dur_ms=dur_ms):
+                result = evaluate_tts_duration_guard(chars, dur_ms)
+                self.assertEqual(result.status, "ABNORMAL")
+
+    def test_short_chunk_is_skipped(self) -> None:
+        result = evaluate_tts_duration_guard(79, 1_000)
+        self.assertEqual(result.status, "SKIPPED")
+
+    def test_zero_or_negative_duration_raises(self) -> None:
+        for dur_ms in (0, -1):
+            with self.subTest(dur_ms=dur_ms), self.assertRaises(ValueError):
+                evaluate_tts_duration_guard(300, dur_ms)
+
+    def test_config_defaults_and_override(self) -> None:
+        defaults = load_tts_duration_guard_config({})
+        self.assertTrue(defaults["enabled"])
+        self.assertEqual(defaults["expected_chars_per_second"], 6.0)
+        self.assertEqual(defaults["max_speed_multiplier"], 1.3)
+        self.assertEqual(defaults["min_chars"], 80)
+        self.assertEqual(defaults["max_regenerations"], 2)
+
+        custom = load_tts_duration_guard_config(
+            {"tts_duration_guard": {"min_chars": 10, "enabled": False}}
+        )
+        self.assertFalse(custom["enabled"])
+        self.assertEqual(custom["min_chars"], 10)
+        self.assertEqual(custom["max_regenerations"], 2)
+
+    def test_char_count_uses_prepared_tts_text(self) -> None:
+        # ふりがな変換 OFF: 括弧付き原文の空白を除いた文字数
+        script = "開普雲（カイプーユン） が発表"
+        self.assertEqual(
+            tts_input_char_count(script, {"furigana_conversion": False}),
+            len("開普雲（カイプーユン）が発表"),
+        )
+        # ふりがな変換 ON: 読みだけに置換された文字数
+        self.assertEqual(
+            tts_input_char_count(script, {"furigana_conversion": True}),
+            len("カイプーユンが発表"),
+        )
 
 
 if __name__ == "__main__":

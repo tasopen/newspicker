@@ -16,6 +16,7 @@ import tempfile
 import time
 import uuid
 import wave
+from dataclasses import dataclass
 
 import yaml
 from google import genai
@@ -191,6 +192,81 @@ def _prepare_tts_script(script: str, meta: dict) -> str:
     if meta.get("furigana_conversion", True):
         script = _clean_text_for_tts(script)
     return _sanitize_text_for_tts(script)
+
+
+# TTS 音声品質ガードの既定設定。
+# config/podcast_meta.yml の tts_duration_guard で上書きできる。
+DEFAULT_TTS_DURATION_GUARD: dict = {
+    "enabled": True,
+    "expected_chars_per_second": 6.0,
+    "max_speed_multiplier": 1.3,
+    "min_chars": 80,
+    "max_regenerations": 2,
+}
+
+
+@dataclass(frozen=True)
+class TtsDurationGuardResult:
+    """TTS 品質ガードの判定結果。"""
+
+    status: str  # "OK" | "ABNORMAL" | "SKIPPED"
+    chars_per_second: float
+
+
+def _merge_tts_duration_guard_config(config: dict | None) -> dict:
+    """既定値に設定値を重ねたガード設定を返す。"""
+    merged = dict(DEFAULT_TTS_DURATION_GUARD)
+    if isinstance(config, dict):
+        for key in merged:
+            if key in config and config[key] is not None:
+                merged[key] = config[key]
+    return merged
+
+
+def load_tts_duration_guard_config(meta: dict) -> dict:
+    """podcast_meta から TTS 品質ガード設定を読み出す。
+
+    設定が存在しない場合は既定値を使用し、既存設定との互換性を維持する。
+    """
+    raw = meta.get("tts_duration_guard") if isinstance(meta, dict) else None
+    return _merge_tts_duration_guard_config(raw if isinstance(raw, dict) else None)
+
+
+def tts_input_char_count(script: str, meta: dict) -> int:
+    """TTS に実際に送信されるテキストの空白を除いた文字数を返す。
+
+    synthesize() と同じ前処理（ふりがな変換・サニタイズ）を通した後の
+    テキストを基準にする。
+    """
+    clean_script = _prepare_tts_script(script, meta)
+    return sum(1 for char in clean_script if not char.isspace())
+
+
+def evaluate_tts_duration_guard(
+    character_count: int,
+    duration_ms: int,
+    config: dict | None = None,
+) -> TtsDurationGuardResult:
+    """TTS 入力文字数と再生時間から読み上げ速度を判定する。
+
+    duration_ms が 0 以下の場合は正常扱いせず ValueError を送出する。
+    min_chars 未満の短いチャンクは判定対象外（SKIPPED）とする。
+    """
+    if duration_ms <= 0:
+        raise ValueError(f"duration_ms must be positive: {duration_ms}")
+
+    cfg = _merge_tts_duration_guard_config(config)
+    if character_count < int(cfg["min_chars"]):
+        return TtsDurationGuardResult(status="SKIPPED", chars_per_second=0.0)
+
+    chars_per_second = character_count / (duration_ms / 1000.0)
+    threshold = float(cfg["expected_chars_per_second"]) * float(
+        cfg["max_speed_multiplier"]
+    )
+    status = "ABNORMAL" if chars_per_second > threshold else "OK"
+    return TtsDurationGuardResult(
+        status=status, chars_per_second=chars_per_second
+    )
 
 
 def _build_tts_contents(clean_script: str, tts_style: str) -> list[types.Part]:

@@ -28,8 +28,13 @@ from agents.announcements import apply_announcements
 from agents.editor import generate_headline_and_body
 from agents.scout import collect, save_seen_urls
 from agents.voice import (
+    _load_meta,
+    _wav_exact_duration_ms,
+    evaluate_tts_duration_guard,
     get_audio_duration,
+    load_tts_duration_guard_config,
     synthesize,
+    tts_input_char_count,
 )
 
 
@@ -57,6 +62,69 @@ def _write_srt(segments: list[tuple[str, int]], srt_path: str) -> None:
     with open(srt_path, "w", encoding="utf-8") as f:
         f.write("\n".join(parts))
     print(f"[voice] Saved SRT {srt_path}")
+
+
+def _synthesize_with_duration_guard(
+    seg_text: str,
+    part_path: str,
+    segment_no: int,
+    meta: dict,
+    debug: bool,
+) -> int:
+    """1チャンクを TTS し、品質ガードで異常なら再生成する。
+
+    戻り値は採用した WAV の再生時間（ミリ秒）。
+    再生成後も異常なら RuntimeError を送出し、異常な WAV は残さない。
+    """
+    guard_cfg = load_tts_duration_guard_config(meta)
+    enabled = bool(guard_cfg.get("enabled", True))
+    max_regenerations = int(guard_cfg.get("max_regenerations", 2))
+    char_count = tts_input_char_count(seg_text, meta)
+
+    attempt = 0
+    while True:
+        synthesize(seg_text, part_path, debug=debug, output_format="wav")
+        with open(part_path, "rb") as f:
+            dur_ms = _wav_exact_duration_ms(f.read())
+
+        if not enabled:
+            return dur_ms
+
+        result = evaluate_tts_duration_guard(char_count, dur_ms, guard_cfg)
+        print(
+            f"[voice][guard] segment={segment_no} chars={char_count} "
+            f"duration={dur_ms}ms cps={result.chars_per_second:.2f} "
+            f"status={result.status}",
+            flush=True,
+        )
+
+        if result.status != "ABNORMAL":
+            return dur_ms
+
+        # 異常な WAV は破棄する
+        if os.path.exists(part_path):
+            os.remove(part_path)
+
+        if attempt >= max_regenerations:
+            print(
+                f"[voice][guard] segment={segment_no} duration={dur_ms}ms "
+                f"cps={result.chars_per_second:.2f} status=FAILED",
+                flush=True,
+            )
+            print(
+                f"[pipeline] ERROR: TTS duration guard failed at segment {segment_no}",
+                flush=True,
+            )
+            raise RuntimeError(
+                f"TTS duration guard failed at segment {segment_no}"
+            )
+
+        attempt += 1
+        print(
+            f"[voice][guard] segment={segment_no} regenerating "
+            f"attempt={attempt}/{max_regenerations}",
+            flush=True,
+        )
 
 
 def run() -> None:
@@ -126,7 +194,6 @@ def run() -> None:
     # 句点・改行で分割し、各セグメントの合計文字数で近似的に2分ごとに分割
     import re
 
-    from agents.voice import _wav_exact_duration_ms
     from agents.voice_concat import concat_wav
     # 分割バッファは300文字ごととする
     max_chars = 300
@@ -145,20 +212,18 @@ def run() -> None:
     
     wav_parts = []
     srt_segments = []
+    meta = _load_meta()
     for i, seg_text in enumerate(seg_groups):
         part_path = wav_path.replace('.wav', f'_part{i+1}.wav')
         print(f"  [voice] Converting segment {i+1}/{len(seg_groups)} ({len(seg_text)} chars)...")
         
         try:
-            # synthesizeでWAV出力
-            synthesize(seg_text, part_path, debug=debug, output_format="wav")
+            # synthesizeでWAV出力（品質ガード付き）
+            dur_ms = _synthesize_with_duration_guard(
+                seg_text, part_path, i + 1, meta, debug
+            )
             wav_parts.append(part_path)
-            
-            # 正確なミリ秒を取得してSRT配列に追加
-            with open(part_path, "rb") as f:
-                b = f.read()
-                dur_ms = _wav_exact_duration_ms(b)
-                srt_segments.append((seg_text, dur_ms))
+            srt_segments.append((seg_text, dur_ms))
         except Exception:  # noqa: BLE001
             # 送信テキストの診断は synthesize 側で出力済み。
             print(f"\n[pipeline] ERROR at segment {i+1}:")

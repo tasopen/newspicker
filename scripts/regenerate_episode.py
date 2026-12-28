@@ -34,9 +34,13 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from agents.announcements import announcement_texts_for_today  # noqa: E402
 from agents.voice import (  # noqa: E402
     _convert_wav_to_mp3,
+    _load_meta,
     _wav_exact_duration_ms,
+    evaluate_tts_duration_guard,
     get_audio_duration,
+    load_tts_duration_guard_config,
     synthesize,
+    tts_input_char_count,
 )
 from agents.voice_concat import concat_wav  # noqa: E402
 from scripts.run_pipeline import _write_srt  # noqa: E402
@@ -141,13 +145,71 @@ def check_language(mp3_path: str, start_ms: int, end_ms: int) -> str:
 
 
 def synthesize_segment(
-    text: str, wav_path: str, seg_no: int, total: int, debug: bool
+    text: str,
+    wav_path: str,
+    seg_no: int,
+    total: int,
+    debug: bool,
+    meta: dict | None = None,
 ) -> int:
-    """1セグメントを TTS し、WAV を wav_path に保存して長さ(ms)を返す。"""
+    """1セグメントを TTS し、WAV を wav_path に保存して長さ(ms)を返す。
+
+    TTS 品質ガードが有効な場合、読み上げ速度が異常なら同じ台本・設定で
+    そのセグメントだけ再生成する。再生成後も異常なら RuntimeError を送出し、
+    異常な WAV は残さない。
+    """
+    if meta is None:
+        meta = _load_meta()
+    guard_cfg = load_tts_duration_guard_config(meta)
+    enabled = bool(guard_cfg.get("enabled", True))
+    max_regenerations = int(guard_cfg.get("max_regenerations", 2))
+    char_count = tts_input_char_count(text, meta)
+
     print(f"[regen] synthesizing segment {seg_no}/{total} ({len(text)} chars)...")
-    synthesize(text, wav_path, debug=debug, output_format="wav")
-    with open(wav_path, "rb") as f:
-        return _wav_exact_duration_ms(f.read())
+    attempt = 0
+    while True:
+        synthesize(text, wav_path, debug=debug, output_format="wav")
+        with open(wav_path, "rb") as f:
+            dur_ms = _wav_exact_duration_ms(f.read())
+
+        if not enabled:
+            return dur_ms
+
+        result = evaluate_tts_duration_guard(char_count, dur_ms, guard_cfg)
+        print(
+            f"[voice][guard] segment={seg_no} chars={char_count} "
+            f"duration={dur_ms}ms cps={result.chars_per_second:.2f} "
+            f"status={result.status}",
+            flush=True,
+        )
+
+        if result.status != "ABNORMAL":
+            return dur_ms
+
+        # 異常な WAV は破棄する
+        if os.path.exists(wav_path):
+            os.remove(wav_path)
+
+        if attempt >= max_regenerations:
+            print(
+                f"[voice][guard] segment={seg_no} duration={dur_ms}ms "
+                f"cps={result.chars_per_second:.2f} status=FAILED",
+                flush=True,
+            )
+            print(
+                f"[regen] ERROR: TTS duration guard failed at segment {seg_no}",
+                flush=True,
+            )
+            raise RuntimeError(
+                f"TTS duration guard failed at segment {seg_no}"
+            )
+
+        attempt += 1
+        print(
+            f"[voice][guard] segment={seg_no} regenerating "
+            f"attempt={attempt}/{max_regenerations}",
+            flush=True,
+        )
 
 
 def update_feed_entry(feed_path: str, mp3_path: str) -> None:
@@ -263,13 +325,16 @@ def main() -> None:
 
     workdir = tempfile.mkdtemp(prefix="regen_ep_")
     try:
+        meta = _load_meta()
         durations: list[int] = []
         for attempt in range(1, MAX_LANGUAGE_RETRIES + 1):
             durations = []
             for i, text in enumerate(texts):
                 wav_path = os.path.join(workdir, f"part{i + 1}.wav")
                 durations.append(
-                    synthesize_segment(text, wav_path, i + 1, total, debug)
+                    synthesize_segment(
+                        text, wav_path, i + 1, total, debug, meta=meta
+                    )
                 )
 
             # 結合 & MP3 変換
