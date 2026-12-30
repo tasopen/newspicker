@@ -1,7 +1,8 @@
 """Gemini API キー階層とクライアント生成の共通ヘルパー。
 
-- 有料キー: GEMINI_API_KEY（TTS・Grounding・フォールバック・週次メンテナンス）
-- 無料キー: GEMINI_API_KEY_FREE（台本生成の主系。未設定なら有料キーに直行）
+- 有料キー: GEMINI_API_KEY（TTS・Grounding Search・フォールバック・週次メンテナンス）
+- 無料キー: GEMINI_API_KEY_FREE（Grounding Search を使わない LLM 呼び出しの主系。
+  未設定なら有料キーに直行）
 """
 from __future__ import annotations
 

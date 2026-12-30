@@ -32,6 +32,7 @@ from xml.etree import ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 from agents.announcements import announcement_texts_for_today  # noqa: E402
+from agents.gemini_client import create_client, is_key_fallback_error  # noqa: E402
 from agents.voice import (  # noqa: E402
     _convert_wav_to_mp3,
     _load_meta,
@@ -108,12 +109,34 @@ def apply_overrides(seg_no: int, text: str) -> str:
     return text
 
 
-def check_language(mp3_path: str, start_ms: int, end_ms: int) -> str:
-    """MP3 の指定区間を書き出し、話されている言語を1語で返す。"""
-    from google import genai
+def check_language(
+    mp3_path: str,
+    start_ms: int,
+    end_ms: int,
+    meta: dict | None = None,
+) -> str:
+    """MP3 の指定区間を書き出し、話されている言語を1語で返す。
+
+    Grounding Search を使わない LLM 呼び出しのため、Free キーを先に試し、
+    失敗したら Paid キーへフォールバックする。モデルは podcast_meta.yml の
+    editor_model を使う。
+    """
     from google.genai import types
 
-    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    if meta is None:
+        meta = _load_meta()
+    model_id = meta.get("editor_model", "gemini-helium")
+
+    free_key = os.environ.get("GEMINI_API_KEY_FREE", "").strip()
+    paid_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    key_candidates: list[tuple[str, str]] = []
+    if free_key:
+        key_candidates.append(("free", free_key))
+    if paid_key:
+        key_candidates.append(("paid", paid_key))
+    if not key_candidates:
+        raise RuntimeError("GEMINI_API_KEY が設定されていません。")
+
     start = start_ms / 1000
     # 冒頭15秒だけ判定すれば言語は十分分かる
     end = min(end_ms / 1000, start + 15)
@@ -131,15 +154,29 @@ def check_language(mp3_path: str, start_ms: int, end_ms: int) -> str:
         )
         with open(tmp_path, "rb") as f:
             audio = f.read()
-        resp = client.models.generate_content(
-            model="gemini-2.5-flash",
-            contents=[
-                types.Part.from_bytes(data=audio, mime_type="audio/wav"),
-                "この音声で話されている言語を1語だけで答えてください。"
-                "例: Japanese / English",
-            ],
-        )
-        return (resp.text or "").strip()
+        last_exception: Exception | None = None
+        for tier, api_key in key_candidates:
+            client = create_client(api_key)
+            try:
+                resp = client.models.generate_content(
+                    model=model_id,
+                    contents=[
+                        types.Part.from_bytes(data=audio, mime_type="audio/wav"),
+                        "この音声で話されている言語を1語だけで答えてください。"
+                        "例: Japanese / English",
+                    ],
+                )
+                return (resp.text or "").strip()
+            except Exception as e:  # noqa: BLE001
+                last_exception = e
+                if tier == "free" and is_key_fallback_error(e):
+                    print(
+                        f"[regen] language check free key failed "
+                        f"({type(e).__name__}); falling back to paid key"
+                    )
+                    continue
+                raise
+        raise RuntimeError(f"language check failed: {last_exception}")
     finally:
         os.unlink(tmp_path)
 
@@ -354,7 +391,7 @@ def main() -> None:
             bad: list[int] = []
             pos = 0
             for i, dur in enumerate(durations):
-                lang = check_language(mp3_path, pos, pos + dur)
+                lang = check_language(mp3_path, pos, pos + dur, meta=meta)
                 print(f"[regen] seg {i + 1} language: {lang}")
                 if "japanese" not in lang.lower() and "日本語" not in lang:
                     bad.append(i + 1)

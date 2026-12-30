@@ -25,6 +25,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 SOURCES_PATH = "config/sources.yml"
 HEALTH_PATH = "config/feed_health.json"
+PODCAST_META_PATH = "config/podcast_meta.yml"
 
 LANGUAGE_LABELS = {
     "en": "English",
@@ -40,6 +41,11 @@ LANGUAGE_LABELS = {
 def _load_sources(path: str = SOURCES_PATH) -> dict:
     with open(path, encoding="utf-8") as f:
         return yaml.safe_load(f)
+
+
+def _load_podcast_meta(path: str = PODCAST_META_PATH) -> dict:
+    with open(path, encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
 
 
 def _save_sources(data: dict, path: str = SOURCES_PATH) -> None:
@@ -148,17 +154,23 @@ def run_health_checks(sources: dict, health: dict, dry_run: bool = False) -> tup
 # ---------------------------------------------------------------------------
 
 def _gemini_grounding_search(prompt: str, api_key: str) -> str | None:
-    """Gemini Grounding Search を使ってプロンプトに回答を得る。"""
-    try:
-        from google import genai
-        from google.genai import types
+    """Gemini Grounding Search を使ってプロンプトに回答を得る。
 
-        client = genai.Client(api_key=api_key)
+    Grounding Search は常に Paid キー（GEMINI_API_KEY）で実行する。
+    モデルは config/podcast_meta.yml の grounding_model を使う。
+    """
+    try:
+        from google.genai import types
+        from agents.gemini_client import create_client
+
+        meta = _load_podcast_meta()
+        model_id = meta.get("grounding_model", "gemini-helium")
+        client = create_client(api_key)
         grounding_tool = types.Tool(google_search=types.GoogleSearch())
         config = types.GenerateContentConfig(tools=[grounding_tool])
 
         response = client.models.generate_content(
-            model="gemini-3-flash-preview",
+            model=model_id,
             contents=prompt,
             config=config,
         )
