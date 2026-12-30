@@ -208,3 +208,10 @@
 2026-12-29T20:20:39.157769+00:00	https://www.itmedia.co.jp/news/article/2612/29/2000004472/
 2026-12-29T20:20:39.157769+00:00	https://ai.watch.impress.co.jp/docs/news/2167586.html
 2026-12-29T20:20:39.157769+00:00	https://ai.watch.impress.co.jp/docs/news/2166869.html
+2026-12-30T20:18:54.305421+00:00	https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours
+2026-12-30T20:18:54.305421+00:00	https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi
+2026-12-30T20:18:54.305421+00:00	https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+2026-12-30T20:18:54.305421+00:00	https://www.tmtpost.com/8257122.html
+2026-12-30T20:18:54.305421+00:00	https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing
+2026-12-30T20:18:54.305421+00:00	https://www.itmedia.co.jp/news/article/2612/30/2000004477/
+2026-12-30T20:18:54.305421+00:00	https://www.zdnet.com/tech/7-underrated-pixel-features-i-swear-by-after-a-decade-with-googles-phones/
