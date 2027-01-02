@@ -234,13 +234,14 @@ def load_tts_duration_guard_config(meta: dict) -> dict:
 
 
 def tts_input_char_count(script: str, meta: dict) -> int:
-    """TTS に実際に送信されるテキストの空白を除いた文字数を返す。
+    """TTS が実際に発音するテキストの空白を除いた文字数を返す。
 
-    synthesize() と同じ前処理（ふりがな変換・サニタイズ）を通した後の
-    テキストを基準にする。
+    ガードの文字数は発音基準で数える。`名称（ふりがな）` は読みだけが発話される
+    ため、`furigana_conversion` の設定に関係なく `_clean_text_for_tts` を通す。
+    `meta` 引数はシグネチャ互換のために残す（内部では未使用）。
     """
-    clean_script = _prepare_tts_script(script, meta)
-    return sum(1 for char in clean_script if not char.isspace())
+    spoken = _sanitize_text_for_tts(_clean_text_for_tts(script))
+    return sum(1 for char in spoken if not char.isspace())
 
 
 def evaluate_tts_duration_guard(

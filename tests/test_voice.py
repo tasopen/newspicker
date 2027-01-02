@@ -222,16 +222,26 @@ class TtsDurationGuardTests(unittest.TestCase):
         self.assertEqual(custom["max_regenerations"], 2)
 
     def test_char_count_uses_prepared_tts_text(self) -> None:
-        # ふりがな変換 OFF: 括弧付き原文の空白を除いた文字数
+        # ふりがな変換 OFF でも発音基準（読みだけ）で数える
         script = "開普雲（カイプーユン） が発表"
         self.assertEqual(
             tts_input_char_count(script, {"furigana_conversion": False}),
-            len("開普雲（カイプーユン）が発表"),
+            len("カイプーユンが発表"),
         )
-        # ふりがな変換 ON: 読みだけに置換された文字数
+        # ふりがな変換 ON: 読みだけに置換された文字数（従来どおり）
         self.assertEqual(
             tts_input_char_count(script, {"furigana_conversion": True}),
             len("カイプーユンが発表"),
+        )
+        # 半角括弧も読みとして扱う
+        self.assertEqual(
+            tts_input_char_count("開普雲(カイプーユン) が発表", {"furigana_conversion": False}),
+            len("カイプーユンが発表"),
+        )
+        # 非かな括弧（注）などは読みとして消さず、発音されるのでカウントされる
+        self.assertEqual(
+            tts_input_char_count("AI（注）と開普雲（カイプーユン）", {"furigana_conversion": False}),
+            len("AI（注）とカイプーユン"),
         )
 
 
