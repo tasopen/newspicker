@@ -14,7 +14,18 @@
       <itunes:name>TasogarePenguin</itunes:name>
       <itunes:email>tasopenservices@gmail.com</itunes:email>
     </itunes:owner>
-    <lastBuildDate>Fri, 01 Jan 2027 05:19:32 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:38:01 +0900</lastBuildDate>
+    <item>
+      <title>ワールド AI ニュース 2027-01-02 10:33:39</title>
+      <link>https://github.com/tasopen/newspicker/releases/download/episodes-2027-01/2027-01-02_103339.mp3</link>
+      <guid isPermaLink="false">https://tasopen.github.io/newspicker/episodes/2027-01-02_103339.mp3</guid>
+      <pubDate>Sat, 02 Jan 2027 10:38:01 +0900</pubDate>
+      <description>おはようございます。1月2日のワールド AI ニュースです。Anthropicが2年以上にわたりClaudeのチャットタイトルや位置情報を外部に誤送信していた問題や、AIボイスレコーダー大手のPlaud（プラウド）でのデータ侵害、さらに2027年からアメリカ各州で施行された新たなAI・SNS規制法など、注目のニュースをお届けします。</description>
+      <enclosure url="https://github.com/tasopen/newspicker/releases/download/episodes-2027-01/2027-01-02_103339.mp3" type="audio/mpeg" length="6301100" />
+      <podcast:transcript url="https://github.com/tasopen/newspicker/releases/download/episodes-2027-01/2027-01-02_103339.srt" type="application/x-subrip" rel="captions" />
+      <itunes:duration>06:33</itunes:duration>
+      <itunes:summary>おはようございます。1月2日のワールド AI ニュースです。Anthropicが2年以上にわたりClaudeのチャットタイトルや位置情報を外部に誤送信していた問題や、AIボイスレコーダー大手のPlaud（プラウド）でのデータ侵害、さらに2027年からアメリカ各州で施行された新たなAI・SNS規制法など、注目のニュースをお届けします。</itunes:summary>
+    </item>
     <item>
       <title>ワールド AI ニュース 2027-01-01 05:17:35</title>
       <link>https://github.com/tasopen/newspicker/releases/download/episodes-2027-01/2027-01-01_051735.mp3</link>
